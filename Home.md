@@ -5,3 +5,4 @@ Welcome to the cgtproxy wiki!
 - [Usage](../#usage)
 - [Build](../blob/master/docs/build.md)
 - [Development](../blob/master/docs/development.md)
+- [Trouble Shooting](../blob/master/docs/troubleshooting.md)
